@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import NavWrapper from "@/components/NavWrapper";
+import { SmoothCursor } from "@/components/ui/smooth-cursor"; // ✅ named import
+
+const navItems = [
+  { label: "Home", href: "/home" },
+  { label: "Services", href: "/services" },
+  { label: "Contact", href: "/contact" },
+];
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,6 +35,8 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <NavWrapper navItems={navItems} activeHref="/" />
+        <SmoothCursor /> {/* ✅ Animated custom cursor */}
         {children}
       </body>
     </html>
