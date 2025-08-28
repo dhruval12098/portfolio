@@ -395,42 +395,7 @@ export default function Home() {
       </section>
 
       {/* Custom CSS */}
-      <style jsx>{`
-        :global(.group\\/pin .absolute.left-1\\/2.top-1\\/2.flex) {
-          background-color: #f3f4f6 !important;
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
-          border-color: rgba(209, 213, 219, 0.6) !important;
-        }
-        
-        :global([data-testid="comet-card"]) {
-          background: transparent !important;
-          box-shadow: none !important;
-          border: none !important;
-        }
-        
-        html {
-          scroll-behavior: smooth;
-        }
-
-        /* Style for vertical text overlay on non-expanded thumbnails */
-        :global(.group.w-6::after, .group.w-8::after, .group.w-10::after, .group.w-14::after) {
-          content: attr(data-overlay-text);
-          position: absolute;
-          top: 50%;
-          left: 8px;
-          transform: translateY(-50%) rotate(-90deg);
-          transform-origin: left center;
-          color: white;
-          font-size: 12px;
-          font-weight: bold;
-          background: rgba(0, 0, 0, 0.5);
-          padding: 4px 8px;
-          border-radius: 4px;
-          white-space: nowrap;
-          pointer-events: none;
-          z-index: 10;
-        }
-      `}</style>
+   
     </main>
   );
 }
